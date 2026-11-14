@@ -1,3 +1,2 @@
 theme = "Bluloco Dark"
-keybind = shift+enter=text:\x1b\r
-
+keybind = shift+enter=text:\n
