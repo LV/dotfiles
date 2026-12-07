@@ -5,7 +5,11 @@ PROMPT='%F{28}$(git branch --show-current 2>/dev/null | sed "s/.*/(&) /")%f%F{22
 alias cat="bat --paging=never"
 alias gg="lazygit"
 alias grep="grep --color=auto"
-alias ls="ls -G"
+if (( $+commands[g] )); then
+    alias ls='g'
+else
+    alias ls="ls -G"
+fi
 alias t="tmux"
 alias v="nvim"
 alias vd='nvim "$HOME/Vault/Daily/$(date +%Y-%m-%d).md"'
