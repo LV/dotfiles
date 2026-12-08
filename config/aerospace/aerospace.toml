@@ -102,6 +102,10 @@ if.app-id = 'com.parallels.desktop.console'
 run = 'move-node-to-workspace ☁️'
 
 [[on-window-detected]]
+if.app-id = 'com.superlogical.rex'
+run = 'move-node-to-workspace ">_"'
+
+[[on-window-detected]]
 if.app-id = 'md.obsidian'
 run = 'move-node-to-workspace 📝'
 
