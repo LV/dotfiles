@@ -1,5 +1,10 @@
 ---@type fun()
 local config = function()
+  require("bluloco").setup({
+    transparent = true,
+    float_window = "transparent",
+  })
+
   vim.cmd("colorscheme bluloco")
 end
 
