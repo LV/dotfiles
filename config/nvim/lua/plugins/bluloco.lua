@@ -1,5 +1,7 @@
 ---@type fun()
 local config = function()
+  -- The colorscheme owns transparency: no separate transparent.nvim plugin
+  -- is needed to clear the `Normal` background or float backgrounds.
   require("bluloco").setup({
     transparent = true,
     float_window = "transparent",
