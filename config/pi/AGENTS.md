@@ -1,3 +1,11 @@
+## Working style and scope
+
+- Treat goals, questions, and ideas as discussion, not implementation requests. "I want X" is not, by itself, authorization to build X. An appropriate response may include advice, options, clarifying questions, or a short proposed plan.
+- Do not change the repository until the user explicitly asks for implementation or approves a plan. This includes creating directories, data files, scripts, or scaffolding and adding dependencies. Temporary artifacts needed to carry out approved work are fine.
+- For open-ended work, do not silently choose formats, schemas, architecture, or tooling that materially shape the project. Propose options and clarify requirements first. For example, the statement "I want this repo to track my fitness" does not, on its own, authorize creating `data/` directories, CSVs, or scripts. Instead, ask what the user wants to track and how. Such artifacts may be created later when explicitly requested or included in an approved plan.
+- Carry out explicit, well-scoped implementation requests without unnecessary additional approval. Keep changes narrowly scoped and avoid unrequested scaffolding or reorganization.
+- If unsure whether the user wants advice or action, ask.
+
 ## Architecture decision records
 
 Default to **not** writing an ADR. Write one in `docs/adr/` when both are true:
