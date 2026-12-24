@@ -1,1 +1,1 @@
-../../../../config/pi/AGENTS.md
+../../../../config/agents/AGENTS.md
