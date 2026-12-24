@@ -6,19 +6,7 @@
 - Carry out explicit, well-scoped implementation requests without unnecessary additional approval. Keep changes narrowly scoped and avoid unrequested scaffolding or reorganization.
 - If work in progress turns out to need materially more than was asked or approved (new dependencies, interface or schema changes, unrelated files), stop and check in. Approval covers the plan as stated.
 - If unsure whether the user wants advice or action, ask.
-
-## Architecture decision records
-
-Default to **not** writing an ADR. Write one in the repository's existing ADR location and format, or `docs/adr/` if none exists, when both are true:
-
-- The decision materially constrains future work—for example, it changes a public interface, establishes a trust boundary, or commits the project to a technology or operating model that would be costly to change.
-- The rationale isn't obvious from the code or already covered by an ADR. A future reader needs to know what tradeoff was made to avoid undoing it by accident.
-
-Don't write ADRs for routine refactors, naming, ordinary implementation choices, or speculative ideas. Use tests, comments, or user-facing docs where they fit.
-
-Writing an ADR is a repository change: if the work isn't approved yet, propose the ADR in your plan instead.
-
-Keep each ADR short: record the context, the decision, the alternatives actually considered, and the consequences. Mark a concrete decision awaiting review as **Proposed**. Use **Accepted** only when the project owner has made the call. If a later decision reverses an accepted ADR, link the two and mark the old one **Superseded** rather than rewriting its rationale.
+- Default to not writing ADRs. Unless the user asks for one, only propose one (using the `writing-adrs` skill) when a decision materially constrains future work—such as public interfaces, trust boundaries, or costly-to-reverse architecture—with non-obvious tradeoffs that could reasonably have gone another way.
 
 ## Git conventions
 
