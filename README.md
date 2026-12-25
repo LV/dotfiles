@@ -19,7 +19,7 @@ NixOS hosts don't use profiles; home-manager picks files from this repo directly
 
 Config content lives in `config/<program>/`. Everything under `profiles/` is a relative symlink into `config/`, except `checks/`. Nothing in `config/` is linked unless a profile points at it.
 
-Shared agent instructions live in `config/agents/AGENTS.md` and are linked into each harness's global config path (`~/.pi/agent/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, `~/.gemini/AGENTS.md`). Skills for the `.agents` layout live in `config/agents/skills/` and are linked into `~/.agents/skills/` one skill at a time rather than by linking the folder: tools such as `rex` and `find-skills` install their own skills there and would otherwise write into this repo.
+Shared agent instructions live in `config/agents/AGENTS.md` and are linked into each harness's global config path (`~/.pi/agent/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, `~/.gemini/AGENTS.md`). Shared skills live in `config/agents/skills/` and are linked into each harness's global skills path (`~/.agents/skills/`, `~/.claude/skills/`, `~/.gemini/config/skills/`) one skill at a time rather than by linking the folder: tools such as `rex` and `find-skills` install their own skills there and would otherwise write into this repo.
 
 ## Acknowledgements
 - `git_diag` was made thanks to [this post](https://piechowski.io/post/git-commands-before-reading-code/)
