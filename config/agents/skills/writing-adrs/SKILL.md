@@ -51,7 +51,7 @@ Use these sections, in this order:
 
 - **Drafting:** Write the settled parts first. List unresolved points the decision depends on under `To be decided` inside **Decision**, and resolve them all before accepting. Points that can wait go in **Open questions**.
 - **Status:** Mark a concrete decision awaiting review as **Proposed**. Use **Accepted** only after the project owner has made the call.
-- **Immutability:** An accepted ADR records what was decided at the time. Fix typos and wording in place only if the edit doesn't change what was decided or why. To reverse or change a decision, write a new ADR and update the old one's status to `Superseded by ADR NNNN` (and link the two).
+- **Immutability:** An accepted ADR records what was decided at the time. Fix typos and wording in place only if the edit doesn't change what was decided or why. When an item in **Open questions** is later settled, remove it (and omit the section if none remain); if the answer warrants an ADR, write a new one rather than expanding the accepted ADR. To reverse or change a decision, write a new ADR and update the old one's status to `Superseded by ADR NNNN` (and link the two).
 
 ## Style
 
