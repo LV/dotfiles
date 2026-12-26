@@ -1,6 +1,6 @@
 ---
 name: "writing-adrs"
-description: "Write, update, or supersede Architecture Decision Records (ADRs). Use automatically when a decision materially constrains future work—changing a public interface, establishing a trust boundary, or committing to a costly-to-reverse technology or operating model—with non-obvious tradeoffs that could reasonably have gone another way, or when the user asks for an ADR. Do not use for routine refactors, naming, ordinary implementation choices, or speculative ideas."
+description: "Write, update, or supersede Architecture Decision Records (ADRs). Use when the user asks for an ADR or approves writing, updating, or superseding one. Do not use for routine refactors, naming, ordinary implementation choices, or speculative ideas."
 ---
 
 # Writing ADRs
