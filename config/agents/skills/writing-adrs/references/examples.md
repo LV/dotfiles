@@ -1,6 +1,20 @@
 # Example ADRs
 
-Three real ADRs from the same project, illustrating the target voice, length, and structure across different situations.
+An index table and three real ADRs from the same project, illustrating the target voice, length, and structure across different situations.
+
+---
+
+> **Illustrates:** A `docs/adr/README.md` index table—each `Summary` is one short sentence capturing the decision and its main constraints so readers can tell which ADRs to open in full.
+
+# Architecture decision records
+
+These records cover decisions that constrain future work: what was decided, why, and which alternatives were rejected.
+
+| ADR | Status | Summary |
+| --- | --- | --- |
+| [0001 — Use a command-line interface](0001-command-line-interface.md) | Accepted | Local CLI with machine-readable output; keep core logic separate from CLI plumbing for reuse. |
+| [0002 — Combine answers with an aggregator model](0002-aggregate-answers.md) | Accepted | Fresh-session aggregator merges anonymized, shuffled answers; fail if fewer than two models answer. |
+| [0003 — Define the result format](0003-result-format.md) | Proposed | Combined answer on stdout by default, `--json` for full output, warnings/failures on stderr, exit codes 0/1/2. |
 
 ---
 

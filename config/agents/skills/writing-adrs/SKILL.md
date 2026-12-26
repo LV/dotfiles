@@ -15,24 +15,25 @@ Do not write ADRs for routine refactors, naming, ordinary implementation choices
 ## Approval and repository conventions
 
 - Writing an ADR is a repository change: if the work isn't approved yet, propose the ADR in your plan rather than creating files.
+- Before drafting, scan the repository's ADR index (`README.md`, or the ADR directory if there is none) for numbering and related decisions, then read in full any ADRs that may already cover, constrain, or be superseded by this one (plus a recent ADR to match local format if the repository already has its own).
 - If the repository already has an ADR directory and format, follow them.
 - Otherwise, create `docs/adr/` with a `README.md` index table and individual files named `NNNN-slug.md`.
 
 ## Bootstrapping `docs/adr/README.md`
 
-When creating `docs/adr/` for the first time, add a short `README.md` with an index table:
+When creating `docs/adr/` for the first time, add a short `README.md` with an index table so future readers can scan all decisions without opening every file:
 
 ```markdown
 # Architecture decision records
 
 These records cover decisions that constrain future work: what was decided, why, and which alternatives were rejected.
 
-| ADR | Status |
-| --- | --- |
-| [0001 — <Decision title>](0001-slug.md) | Proposed |
+| ADR | Status | Summary |
+| --- | --- | --- |
+| [0001 — <Decision title>](0001-slug.md) | Proposed | <One sentence: the decision and its key constraints.> |
 ```
 
-Add each new ADR to the table and update its status whenever it changes.
+Add each new ADR to the table with a one-sentence summary of the decision and its main constraints. Update a row whenever its status changes or a `Proposed` decision changes.
 
 ## Structure
 
