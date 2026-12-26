@@ -12,6 +12,7 @@
 - Carry out explicit, well-scoped implementation requests without unnecessary additional approval. Keep changes narrowly scoped and avoid unrequested scaffolding or reorganization.
 - If work in progress turns out to need materially more than was asked or approved (new dependencies, interface or schema changes, unrelated files), stop and check in. Approval covers the plan as stated.
 - If unsure whether the user wants advice or action, ask.
+- When planning or making architectural, interface, or design changes in a repo with ADRs (typically `docs/adr/`), scan the ADR index first and read any relevant ADRs in full.
 - Default to not writing ADRs. Unless the user asks for one, only propose one when a decision materially constrains future work—such as public interfaces, trust boundaries, or costly-to-reverse architecture—with non-obvious tradeoffs that could reasonably have gone another way. Use the `writing-adrs` skill when writing, updating, or superseding one.
 
 ## Git conventions
